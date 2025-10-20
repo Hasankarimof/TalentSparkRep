@@ -1,0 +1,13 @@
+# Node/React
+node_modules/
+build/
+dist/
+.env
+.env.*.local
+*.log
+
+# OS
+.DS_Store
+
+# VSCode
+.vscode/
